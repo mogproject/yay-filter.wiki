@@ -10,6 +10,13 @@
 
 ## Testing
 
+- Firefox
+  - Open `about:debugging`
+  - Click on `This Firefox`
+  - Click on `Load Temporary Add-on...` and select `dist/firefox/manifest.json`
+
+## Unit Testing
+
 - Run all tests: `npm run test`
 - Watch tests: `npm run test:watch`
 - Run all tests and collect the line coverage: `npm run coverage`
