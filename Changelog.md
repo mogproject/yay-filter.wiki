@@ -1,8 +1,12 @@
 ## v0.1.3 (3/7/2021)
 
+*For Chrome only*
+
 - Adjusted styles for Chrome
 
 ## v0.1.2 (3/7/2021)
+
+*For Firefox only*
 
 - Fixed tooltip visibility bug (brought by YouTube's change in the late February of 2021)
 - Added support for more settings
