@@ -1,3 +1,11 @@
+## v0.1.2 (3/7/2021)
+
+- Fixed tooltip visibility bug (brought by YouTube's change in the late February of 2021)
+- Added support for more settings
+  - Not displaying the filter button
+  - Toggling language/word filter
+  - Regular expressions for word filter
+
 ## v0.1.1 (1/8/2021)
 
 - Added support for filtering replies
