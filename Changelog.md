@@ -1,3 +1,7 @@
+## v0.1.5 (6/2/2021)
+
+- Removed character limit in the Blocked Words input
+
 ## v0.1.3 (3/7/2021)
 
 *For Chrome only*
