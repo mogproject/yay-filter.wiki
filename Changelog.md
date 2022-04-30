@@ -1,3 +1,9 @@
+## v0.2.0 (4/30/2022)
+
+- Caught up with recent changes on YouTube UI.
+- Updated some library versions.
+- Added Russian localization.
+
 ## v0.1.5 (6/2/2021)
 
 - Removed character limit in the Blocked Words input
