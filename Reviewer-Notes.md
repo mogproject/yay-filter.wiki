@@ -1,8 +1,8 @@
 ```
 Instructions
 
-Operating system: macOS Catalina Version 10.15.7
-Build manager: npm version 7.6.1
+Operating system: macOS Monterey Version 12.2.1
+Build manager: npm version 8.5.5
 Build command: npm install && npm run build
 Output: dist/firefox.zip
 ```
