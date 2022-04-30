@@ -1,3 +1,7 @@
+## v0.2.1 (4/30/2022)
+
+- Fixed a bug in filtering replies.
+
 ## v0.2.0 (4/30/2022)
 
 - Caught up with recent changes on YouTube UI.
